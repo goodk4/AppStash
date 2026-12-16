@@ -24,6 +24,29 @@
     "apps/swipix/s2.jpg",
     "apps/swipix/s3.jpg"
    ]
+  },
+  {
+   "id": "myvitae",
+   "name": "MyVitae",
+   "desc": "Créer ton cv et ta lettre de motivation facilement. ",
+   "about": "",
+   "notes": "",
+   "cat": "Autres",
+   "ver": "1.0",
+   "type": "apk",
+   "c1": "#4F46E5",
+   "c2": "#7C3AED",
+   "feat": false,
+   "updated": "2026-12-16",
+   "file": "apps/myvitae/MyVitae.apk",
+   "sha256": "6da8d4c64e1e3880ecc12022ed556b75140cc4a830a011902b36b766635e214b",
+   "size": 21379701,
+   "shots": [
+    "apps/myvitae/s0.jpg",
+    "apps/myvitae/s1.jpg",
+    "apps/myvitae/s2.jpg",
+    "apps/myvitae/s3.jpg"
+   ]
   }
  ]
 }
