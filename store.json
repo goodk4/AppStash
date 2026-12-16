@@ -1,0 +1,29 @@
+{
+ "name": "AppStash",
+ "owner": "AK",
+ "apps": [
+  {
+   "id": "swipix",
+   "name": "Swipix",
+   "desc": "Trier en tout simplicité en swipant! ",
+   "about": "",
+   "notes": "",
+   "cat": "Photos",
+   "ver": "1.0",
+   "type": "apk",
+   "c1": "#4F46E5",
+   "c2": "#7C3AED",
+   "feat": false,
+   "updated": "2026-12-16",
+   "file": "apps/swipix/Swipix.apk",
+   "sha256": "26802f0e17dab65f500c600bce8c942a85e37f551d1ed0699fd2632ac01ad06b",
+   "size": 22870816,
+   "shots": [
+    "apps/swipix/s0.jpg",
+    "apps/swipix/s1.jpg",
+    "apps/swipix/s2.jpg",
+    "apps/swipix/s3.jpg"
+   ]
+  }
+ ]
+}
