@@ -47,6 +47,29 @@
     "apps/myvitae/s2.jpg",
     "apps/myvitae/s3.jpg"
    ]
+  },
+  {
+   "id": "salatpro",
+   "name": "SalatPro",
+   "desc": "Application d'horaire prière avec pleins d'autres outils",
+   "about": "",
+   "notes": "",
+   "cat": "Autres",
+   "ver": "1.0",
+   "type": "apk",
+   "c1": "#4F46E5",
+   "c2": "#7C3AED",
+   "feat": false,
+   "updated": "2026-12-16",
+   "file": "apps/salatpro/SalatPro.apk",
+   "sha256": "6b1b135d7a74a40c64517f03a28b60df1e641c2f3f95c6adc166901f7b1148eb",
+   "size": 29920209,
+   "shots": [
+    "apps/salatpro/s0.jpg",
+    "apps/salatpro/s1.jpg",
+    "apps/salatpro/s2.jpg",
+    "apps/salatpro/s3.jpg"
+   ]
   }
  ]
 }
