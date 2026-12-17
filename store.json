@@ -94,7 +94,13 @@
    "file": "apps/playdeck/1.0/PlayDeck-v1.0-22h40.apk",
    "sha256": "650b0fae22d7b8d0486234227a73fef028adfd5d81553125dc4cb86455d533d8",
    "size": 21498357,
-   "icon": "apps/playdeck/icon.png"
+   "icon": "apps/playdeck/icon.png",
+   "shots": [
+    "apps/playdeck/s0.jpg",
+    "apps/playdeck/s1.jpg",
+    "apps/playdeck/s2.jpg",
+    "apps/playdeck/s3.jpg"
+   ]
   }
  ]
 }
